@@ -3,7 +3,6 @@ import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
 import Home from './components/Home';
 import "slick-carousel/slick/slick.css"; 
 import "slick-carousel/slick/slick-theme.css";
-import Courses from './components/Courses'; // Assuming you have a Courses component
 import AdminCourse from './components/AdminCourse';
 import AdminCourseForm from './components/CoursesUserPage';
 import About from './components/About'; // Assuming you have an About component
@@ -29,7 +28,7 @@ function App() {
     <Router>
       <Routes>
         <Route path="/" element={<Home />} />
-        <Route path="/courses" element={<Courses />} />
+
         <Route path="/about" element={<About/>} />
         <Route path="/login" element={<Login />} />
         <Route path="/register" element={<Register />} />
